@@ -1,4 +1,4 @@
-// priority: -100
+// priority: 100
 'use strict';
 
 /**
@@ -187,7 +187,28 @@ global.Namespace = {
 	 * @param {string | number} x
 	 * @returns string
 	 * */
-	tt: (id, x) => global.Namespace.mod(`traveloptics`, id, x)
+	tt: (id, x) => global.Namespace.mod(`traveloptics`, id, x),
+	/**
+	 * farmersdelight
+	 * @param {string} id
+	 * @param {string | number} x
+	 * @returns string
+	 * */
+	farm: (id, x) => global.Namespace.mod(`farmersdelight`, id, x),
+	/**
+	 * sewingkit
+	 * @param {string} id
+	 * @param {string | number} x
+	 * @returns string
+	 * */
+	sew: (id, x) => global.Namespace.mod(`sewingkit`, id, x),
+	/**
+	 * overgeared
+	 * @param {string} id
+	 * @param {string | number} x
+	 * @returns string
+	 * */
+	geare: (id, x) => global.Namespace.mod(`overgeared`, id, x)
 };
 
 global.KUtils = {
