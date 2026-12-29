@@ -1,0 +1,46 @@
+#Minimum spacing value used when no override matches.
+#In horizontal mode this is a chunk radius between structure starts.
+#In 3D mode this is converted to blocks using 16 blocks per chunk.
+#Range: 0 ~ 10000
+globalSpacingRadiusChunks = 50
+#Structure ids or wildcard patterns that should bypass Better Sparse Structures entirely.
+#Whitelisted structures are never blocked by this mod.
+#Whether they also count as blockers for other structures is controlled by countWhitelistedStructuresForSpacing.
+#Examples:
+#  "minecraft:*"
+#  "minecraft:pillager_outpost"
+#  "mystructures:ancient_*"
+whitelistedStructures = []
+#If true, whitelisted structures are still remembered as nearby blockers for other structures. They are still never blocked themselves.
+countWhitelistedStructuresForSpacing = true
+#Per-structure or per-namespace spacing overrides in the form "pattern=radius".
+#More specific matches win over broader ones. Later entries win ties.
+#Override values are in chunks, and in 3D mode each chunk is treated as 16 blocks.
+#Examples:
+#  "minecraft:* = 24"
+#  "minecraft:pillager_outpost = 80"
+#  "mystructures:ancient_* = 128"
+spacingRadiusOverrides = []
+#If true, spacing is scaled by realized structure size.
+#The size score uses the hybrid formula footprint * sqrt(height).
+#Small structures shrink spacing, large structures expand it.
+enableSizeScaledSpacing = false
+#The hybrid size score that counts as the smallest structure for size-scaled spacing.
+#Range: 0.0 ~ 1.0E12
+minimumSize = 10.0
+#The hybrid size score that counts as the largest structure for size-scaled spacing.
+#Range: 0.0 ~ 1.0E12
+maximumSize = 1000.0
+#How strongly size scaling changes spacing.
+#A value of 10 means the smallest structures use 0.1x spacing, the midpoint uses 1x, and the largest use 10x.
+#Range: 1.0 ~ 1000.0
+distanceModifier = 10.0
+#If true, spacing is checked in 3D using full structure bounding boxes. Each spacing chunk is treated as 16 blocks.
+use3dBlockSpacing = false
+#If false, a new structure is rejected whenever its realized 3D bounding box overlaps any already-allowed structure, regardless of whitelisting.
+allowStructureOverlap = false
+#Sends server-side structure attempt debug markers to modded clients that support them.
+sendDebugStructureMarkers = false
+#Logs accepted, rejected, and whitelisted structure attempts at INFO level.
+logStructureAttempts = true
+

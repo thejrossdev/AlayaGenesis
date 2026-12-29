@@ -1,0 +1,7 @@
+{
+  "buildHeight": {
+    "minBuildHeight": -1024,
+    "maxBuildHeight": 320
+  },
+  "debug": false
+}

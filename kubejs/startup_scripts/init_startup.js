@@ -1,6 +1,10 @@
 // priority: 100
 'use strict';
 
+ForgeEvents.onEvent('net.minecraftforge.event.ItemAttributeModifierEvent', e => {
+	registerAttributesItems(e);
+});
+
 StartupEvents.registry('item', (/** @param {Registry.Item} e */ e) => {
 	registerCreateItems(e);
 });

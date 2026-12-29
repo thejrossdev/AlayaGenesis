@@ -1,0 +1,15 @@
+
+["Server Configs for The Horse-Man Mod"]
+	#The chance for the Horse-Man to spawn (1 in x)
+	#Range: > 1
+	"Horse-Man Spawn Cooldown" = 4
+	#The knockback force for the Horse-Man's charge attack
+	#Range: > 0
+	"Charge Attack Knockback Force" = 10
+	#The health percentage required for Horse-Man to be able to charge attack
+	#Range: 0.0 ~ 1.0
+	"Health to Charge" = 0.75
+	#The amount of ticks the Horse-Man can be out of sight before it despawns
+	#Range: > 0
+	"Ticks Out of Sight" = 200
+

@@ -1,5 +1,5 @@
-// priority: -100
-"use strict";
+// priority: 100
+'use strict';
 
 /**
  * Namespace utility functions
@@ -12,7 +12,7 @@ global.Namespace = {
 	 * @param {string | number} x
 	 * @returns string
 	 * */
-	mod: (domain, id, x) => (x ? `${x}x ` : "") + (id.startsWith("#") ? "#" : "") + domain + ":" + id.replace("#", ""),
+	mod: (domain, id, x) => (x ? `${x}x ` : '') + (id.startsWith('#') ? '#' : '') + domain + ':' + id.replace('#', ''),
 	/**
 	 * Minecraft
 	 * @param {string} id
@@ -181,6 +181,34 @@ global.Namespace = {
 	 * @returns string
 	 * */
 	nexp: (id, x) => global.Namespace.mod(`netherexp`, id, x),
+	/**
+	 * Traveloptics. T.O. Magic 'n
+	 * @param {string} id
+	 * @param {string | number} x
+	 * @returns string
+	 * */
+	tt: (id, x) => global.Namespace.mod(`traveloptics`, id, x),
+	/**
+	 * farmersdelight
+	 * @param {string} id
+	 * @param {string | number} x
+	 * @returns string
+	 * */
+	farm: (id, x) => global.Namespace.mod(`farmersdelight`, id, x),
+	/**
+	 * sewingkit
+	 * @param {string} id
+	 * @param {string | number} x
+	 * @returns string
+	 * */
+	sew: (id, x) => global.Namespace.mod(`sewingkit`, id, x),
+	/**
+	 * overgeared
+	 * @param {string} id
+	 * @param {string | number} x
+	 * @returns string
+	 * */
+	geare: (id, x) => global.Namespace.mod(`overgeared`, id, x)
 };
 
 global.KUtils = {
@@ -192,5 +220,5 @@ global.KUtils = {
 	arrayFilterResource: (elements, resource) =>
 		elements.filter((element, index, array) => {
 			element.startsWith(resource);
-		}),
+		})
 };

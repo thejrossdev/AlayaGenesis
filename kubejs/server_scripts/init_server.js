@@ -1,15 +1,15 @@
 // priority: 100
-"use strict";
+'use strict';
 
-ServerEvents.tags("item", (e) => {
+ServerEvents.tags('item', (e) => {
 	registerAasItemsTags(e);
 });
 
-ServerEvents.tags("block", (e) => {
+ServerEvents.tags('block', (e) => {
 	registerAasBlockTags(e);
 });
 
-ServerEvents.tags("worldgen/biome", (e) => {
+ServerEvents.tags('worldgen/biome', (e) => {
 	registerAasBiomeTags(e);
 	registerAasOreBiomeTags(e);
 });
@@ -22,4 +22,6 @@ ServerEvents.recipes((e) => {
 	registerSimplySwordsRecipes(e);
 	registerRefmRecipes(e);
 	registerMinecraftRecipes(e);
+	registerSewingKitRecipes(e);
+	registerOvergearedRecipes(e);
 });

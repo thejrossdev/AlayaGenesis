@@ -1,0 +1,14 @@
+
+[stamina_rework]
+	#Turns the custom stamina system
+	enableStaminaRework = false
+
+	[stamina_rework.fast_regen_cooldown]
+		#t
+		#instead of Epic Fight's default 30 ticks, as long as the player still has stamina left (> 0).
+		enableFastRegenCooldown = true
+		#Number of ticks to wait before stamina regen can resume after an action,
+		#used when 'enableFastRegenCooldown' is true and stamina > 0. Epic Fight's vanilla default is 30.
+		#Range: 1 ~ 30
+		regenAwaitTicksOverride = 1
+

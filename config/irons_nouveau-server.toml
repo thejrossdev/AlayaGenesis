@@ -1,0 +1,109 @@
+
+#Iron spell base levels used by Ars glyphs. Amplify/Dampen apply after this policy.
+[spell_levels]
+	#PERSONAL_SCROLL: highest native scroll personally crafted/upgraded (existing behavior).
+	#FIXED: configured default level, with optional overrides for individual Iron spell IDs.
+	#Allowed Values: PERSONAL_SCROLL, FIXED
+	mode = "PERSONAL_SCROLL"
+	#Base level for spells without an override in FIXED mode. Not limited to the native scroll maximum.
+	#Range: > 1
+	default_level = 1
+	#Used only in FIXED mode. Format: namespace:spell_id=positive_integer.
+	#Example: ["irons_spellbooks:firebolt=3", "irons_spellbooks:heal=2"]. Last duplicate wins.
+	#Use Iron spell IDs, not irons_nouveau:glyph_* IDs. Unknown but well-formed IDs are harmless.
+	overrides = []
+	#Keep the existing creative-mode native maximum. Set false to use the selected level policy in creative too.
+	creative_native_max = true
+
+[learning]
+	#Independent of spell_levels.mode.
+	#SCROLL_CRAFTING: personally craft/upgrade a native Iron scroll to unlock its glyph (optional).
+	#ARS: use Ars learned-glyph records and glyph items. Scribe recipes consume a matching Iron scroll and a source gem.
+	#ARS permits Iron glyphs in normal Ars random loot. Neither mode auto-teaches every glyph.
+	#Allowed Values: SCROLL_CRAFTING, ARS
+	mode = "ARS"
+
+[chanting]
+	#Add a pre-cast chant to active Ars casts containing Iron & Nouveau glyphs.
+	#False restores immediate casting. Pure Ars/addon spells and subsequent hit/passive triggers are unchanged.
+	enabled = true
+	#MAXIMUM: longest Iron chant in the recipe. SUM: add each Iron glyph occurrence.
+	#Both use native Iron effective cast times, including cast-time reduction and the resolved spell level.
+	#Instant spells and continuous channel durations contribute no pre-cast time. Split copies do not multiply it.
+	#Allowed Values: MAXIMUM, SUM
+	mode = "MAXIMUM"
+
+[cooldowns]
+	#Native Iron cooldowns for player casts containing Iron & Nouveau glyphs. Enabled by default.
+	#Shared with native Iron spellbooks and across Ars recipes; uses Iron cooldown reduction, events and synchronization.
+	#Check before chanting and again on release. Successful release starts each distinct spell's cooldown once.
+	#Existing projectiles, split branches and continuous effects keep running and paying mana normally.
+	#Includes active caster tools, bows/crossbows and Enchanter's Sword magic; automatic turrets and passive equipment are unchanged.
+	#Creative follows Iron's creative cooldown setting. False preserves previous bridge behavior.
+	enabled = true
+
+[movement]
+	#Use native Iron player movement restrictions during bridge chanting, player-anchored breaths and telekinesis.
+	#Restricts the actual breathing player, not a remote caster. Mob- and block-position breaths restrict nobody.
+	#Reuses Iron input scaling and CASTING_MOVESPEED. Non-player entities receive no additional restriction.
+	#Multiple bridge casts never multiply this penalty. False disables only bridge restrictions, not native Iron casting.
+	enabled = true
+
+[mana]
+	#Pay player Iron glyph trigger costs from Iron's native mana pool. Enabled by default.
+	#False restores the Ars caster resource route. Does not change ordinary Ars glyph costs or Hex media costs.
+	#Split affordability and ongoing effects use the same selected pool; creative remains free.
+	#Non-player and fake-player casters retain their previous resource route.
+	use_iron_mana = true
+
+[apprentice_single_projectiles]
+	#Inscribe Ice and Lunar Aim single-projectile glyphs only. 0 divides by the native volley count at this level; 1 keeps full native cost.
+	#Range: 0 ~ 1000
+	mana_divisor = 0
+	#0 uses native volley count; 1 keeps full wind-up. Native cast speed modifiers still apply.
+	#Range: 0 ~ 1000
+	chant_divisor = 0
+	#0 uses native volley count; 1 keeps full cooldown. Shares native cooldown; mixed full-volley recipes keep the longer cooldown.
+	#Range: 0 ~ 1000
+	cooldown_divisor = 0
+	#Sky Edge single-sword glyph only: 0 divides by native volley count at this level; 1 keeps full native cost.
+	#Range: 0 ~ 1000
+	sky_edge_mana_divisor = 0
+	#Sky Edge single sword: 0 divides native wind-up by volley count; 1 keeps full wind-up.
+	#Range: 0 ~ 1000
+	sky_edge_chant_divisor = 0
+	#Sky Edge single sword: 0 divides cooldown by volley count; 1 keeps full cooldown. Full volley and single sword share the native cooldown.
+	#Range: 0 ~ 1000
+	sky_edge_cooldown_divisor = 0
+	#Quick Arms and Commence Fire single-shot effects: 0 uses native total shot count; 1 retains full cost.
+	#Range: 0 ~ 1000
+	gun_mana_divisor = 0
+	#0 divides the single-shot wind-up by native total shot count; 1 retains full wind-up.
+	#Range: 0 ~ 1000
+	gun_chant_divisor = 0
+	#0 divides the single-shot cooldown by native total shot count; full volleys share the same cooldown.
+	#Range: 0 ~ 1000
+	gun_cooldown_divisor = 0
+
+[native_self]
+	#Enable automatically generated glyphs for external Iron spell registries. Only player self triggers are supported.
+	#Uses native targeting, channel callbacks and recasts. Individual glyphs also have their usual enabled config.
+	enabled = true
+
+#Deprecated: armor fusion and tier toughness have moved to the standalone Ars Fusion mod.
+#These historical values are retained for configuration compatibility and no longer create new effects.
+[armor_fusion]
+	#Allow one vanilla-anvil fusion: Ars armor on the left, same-slot Iron armor on the right, for one level.
+	#Disabled by default. Existing fused items retain their data and abilities when new fusion crafting is disabled.
+	#Keeps the Ars item, appearance, threads, upgrades, durability and enchantments; adds donor attributes except armor/toughness and its native spell container.
+	enabled = false
+	#Optional pack rule for all Ars-perk armor, fused or not. Extra toughness per displayed Ars tier (1, 2, 3...).
+	#Zero leaves native armor unchanged. One grants +1/+2/+3 toughness per piece. Re-equip after changing at runtime.
+	#Range: 0.0 ~ 1000.0
+	ars_toughness_per_tier = 0.0
+
+[compatibility]
+	#Show the one-time login notice when Ars 'n Spells is installed alongside Iron & Nouveau.
+	#False hides only the notice. A hidden notice is not marked as read.
+	show_ars_n_spells_notice = true
+

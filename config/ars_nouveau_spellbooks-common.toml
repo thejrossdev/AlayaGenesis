@@ -1,0 +1,396 @@
+
+[source_scrolls]
+	#优先尝试消耗魔源，然后再消耗铁魔法法力值。（Try consuming Source before Iron's mana.）
+	prefer_source = true
+	#1点铁魔法法力值等价于多少点魔源。（How many Source points equal one mana point.）
+	#Range: 1.0E-6 ~ 1.0E9
+	source_per_mana = 1.0
+	#为支持的效果使用魔艺法术学派伤害类型。（Use the Ars Nouveau spell-school damage type for supported effects.）
+	replace_damage_type = true
+	#强化·魔符释放最多追加的强化魔符数量。（Maximum number of Amplify glyphs added by Amplify Source Scrolls.）
+	#Range: 0 ~ 1024
+	amplify_max_extra_augments = 64
+	#时运·魔符释放最多追加的时运魔符数量。（Maximum number of Fortune glyphs added by Fortune Source Scrolls.）
+	#Range: 0 ~ 1024
+	fortune_max_extra_augments = 64
+	#范围·魔符释放最多追加的范围魔符数量。（Maximum number of AOE glyphs added by AOE Source Scrolls.）
+	#Range: 0 ~ 1024
+	aoe_max_extra_augments = 16
+	#延时·魔符释放最多追加的延时魔符数量。（Maximum number of Extend Time glyphs added by Extend Time Source Scrolls.）
+	#Range: 0 ~ 1024
+	extend_time_max_extra_augments = 64
+	#加速·魔符释放最多追加的加速魔符数量。（Maximum number of Accelerate glyphs added by Accelerate Source Scrolls.）
+	#Range: 0 ~ 1024
+	accelerate_max_extra_augments = 64
+	#分裂·魔符释放最多追加的分裂魔符数量。（Maximum number of Split glyphs added by Split Source Scrolls.）
+	#Range: 0 ~ 1024
+	split_max_extra_augments = 64
+	#开启时，分支卷轴的追加魔符从配方的第一个效果魔符开始（1→10）；关闭时恢复为从最后一个效果魔符开始（10→1）。（When enabled, branch scrolls attach their extra augments to the FIRST effect glyph of the recipe (1 to 10); disable to restore the last effect glyph (10 to 1).）
+	forward_augment_order = true
+
+[familiars]
+
+	[familiars.familiar_starbuncle]
+
+		[familiars.familiar_starbuncle.general]
+			#启用该使魔提供的游戏属性加成。（Enable this familiar's gameplay bonuses.）
+			bonuses_enabled = true
+			#首次召唤时显示该使魔模型；激活期间可通过潜行施法切换。（Show this familiar model when first summoned; sneak-cast toggles it while active.）
+			show_model = true
+			#1级使魔的基础持续时间，单位为秒。（Level 1 base duration in seconds.）
+			#Range: 1 ~ 86400
+			base_duration_seconds = 180
+			#1级之后每提升一级增加的持续时间，单位为秒。（Extra duration in seconds for every level after level 1.）
+			#Range: 0 ~ 86400
+			duration_per_level_seconds = 60
+
+		[familiars.familiar_starbuncle.bonuses]
+			#独立启用主要属性加成。（Enable the primary bonus independently.）
+			movement_speed_enabled = true
+			#每级提供的移动速度加成（0.10代表10%）。（Movement speed bonus per spell level; 0.10 means 10%.）
+			#Range: 0.0 ~ 1000000.0
+			movement_speed_per_level = 0.1
+			#主要属性加成的最终上限。（Maximum final value for the primary bonus.）
+			#Range: 0.0 ~ 1000000.0
+			movement_speed_cap = 2.0
+			#独立启用次要属性加成。（Enable the secondary bonus independently.）
+			cast_time_reduction_enabled = true
+			#每级提供的吟唱时间缩减（0.025代表2.5%）。（Cast-time reduction per spell level; 0.05 means 5%.）
+			#Range: 0.0 ~ 1000000.0
+			cast_time_reduction_per_level = 0.025
+			#次要属性加成的最终上限。（Maximum final value for the secondary bonus.）
+			#Range: 0.0 ~ 1000000.0
+			cast_time_reduction_cap = 1.0
+
+		[familiars.familiar_starbuncle.automatic_spellcasting]
+			#允许该使魔自动寻找目标并施法；关闭时仍保留原型实体行动和主人跟随。（Allow this familiar to acquire targets and cast automatically; when disabled, the prototype entity AI and owner-follow behavior remain active.）
+			enabled = true
+			#空闲自主行动时与主人的最大距离，超出后会跟随。（Maximum owner distance during idle autonomous movement before following.）
+			#Range: 0.0 ~ 128.0
+			follow_radius = 5.0
+			#战斗时与主人的最大距离，超出后会跟随。（Maximum owner distance while fighting before following.）
+			#Range: 0.0 ~ 128.0
+			combat_follow_radius = 24.0
+			#空闲时触发传送回主人身边的距离。（Owner distance while idle at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			teleport_radius = 12.0
+			#战斗时触发传送回主人身边的距离。（Owner distance while fighting at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			combat_teleport_radius = 48.0
+			#1级使魔继承主人的法术强度比例（0.5代表50%）。（Owner spell-power ratio inherited at familiar level 1; 0.5 means 50%.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance = 0.5
+			#使魔每提升一级额外继承的主人法术强度比例。（Additional owner spell-power ratio inherited per familiar level.）
+			#Range: 0.0 ~ 10.0
+			spell_power_per_level = 0.1
+			#继承主人法术强度比例的上限。（Maximum owner spell-power inheritance multiplier.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance_cap = 1.0
+			#使魔按顺序尝试的ISSB法术ID列表；无效ID会被忽略，全部无效时使用曳光弹。（Ordered ISSB spell-id list; invalid ids are ignored, and guiding_bolt is used if none are valid.）
+			spell_ids = ["irons_spellbooks:guiding_bolt"]
+
+		[familiars.familiar_starbuncle.cooldown_floor]
+			#启用该使魔的施法冷却下限：法术自身基础冷却低于下限时按该下限计算，再乘主人的冷却缩减。（Enable this familiar's base-cooldown floor: a spell whose base cooldown is below the floor is treated as the floor first, and only then scaled by the owner's cooldown reduction.）
+			enabled = true
+			#冷却下限，单位为秒（默认 4.0 秒 = 80 tick）。（Cooldown floor in seconds; 4.0 seconds equals 80 ticks.）
+			#Range: 0.0 ~ 3600.0
+			min_cooldown_seconds = 4.0
+
+	[familiars.familiar_bookwyrm]
+
+		[familiars.familiar_bookwyrm.general]
+			#启用该使魔提供的游戏属性加成。（Enable this familiar's gameplay bonuses.）
+			bonuses_enabled = true
+			#首次召唤时显示该使魔模型；激活期间可通过潜行施法切换。（Show this familiar model when first summoned; sneak-cast toggles it while active.）
+			show_model = true
+			#1级使魔的基础持续时间，单位为秒。（Level 1 base duration in seconds.）
+			#Range: 1 ~ 86400
+			base_duration_seconds = 180
+			#1级之后每提升一级增加的持续时间，单位为秒。（Extra duration in seconds for every level after level 1.）
+			#Range: 0 ~ 86400
+			duration_per_level_seconds = 60
+
+		[familiars.familiar_bookwyrm.bonuses]
+			#独立启用主要属性加成。（Enable the primary bonus independently.）
+			spell_power_enabled = true
+			#每级提供的通用法术强度加成（0.025代表2.5%）。（General spell-power bonus per spell level; 0.05 means 5%.）
+			#Range: 0.0 ~ 1000000.0
+			spell_power_per_level = 0.025
+			#主要属性加成的最终上限。（Maximum final value for the primary bonus.）
+			#Range: 0.0 ~ 1000000.0
+			spell_power_cap = 1.0
+
+		[familiars.familiar_bookwyrm.automatic_spellcasting]
+			#允许该使魔自动寻找目标并施法；关闭时仍保留原型实体行动和主人跟随。（Allow this familiar to acquire targets and cast automatically; when disabled, the prototype entity AI and owner-follow behavior remain active.）
+			enabled = true
+			#空闲自主行动时与主人的最大距离，超出后会跟随。（Maximum owner distance during idle autonomous movement before following.）
+			#Range: 0.0 ~ 128.0
+			follow_radius = 5.0
+			#战斗时与主人的最大距离，超出后会跟随。（Maximum owner distance while fighting before following.）
+			#Range: 0.0 ~ 128.0
+			combat_follow_radius = 24.0
+			#空闲时触发传送回主人身边的距离。（Owner distance while idle at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			teleport_radius = 12.0
+			#战斗时触发传送回主人身边的距离。（Owner distance while fighting at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			combat_teleport_radius = 48.0
+			#1级使魔继承主人的法术强度比例（0.5代表50%）。（Owner spell-power ratio inherited at familiar level 1; 0.5 means 50%.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance = 0.5
+			#使魔每提升一级额外继承的主人法术强度比例。（Additional owner spell-power ratio inherited per familiar level.）
+			#Range: 0.0 ~ 10.0
+			spell_power_per_level = 0.1
+			#继承主人法术强度比例的上限。（Maximum owner spell-power inheritance multiplier.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance_cap = 1.0
+			#使魔按顺序尝试的ISSB法术ID列表；无效ID会被忽略，全部无效时使用曳光弹。（Ordered ISSB spell-id list; invalid ids are ignored, and guiding_bolt is used if none are valid.）
+			spell_ids = ["irons_spellbooks:magic_missile"]
+
+		[familiars.familiar_bookwyrm.cooldown_floor]
+			#启用该使魔的施法冷却下限：法术自身基础冷却低于下限时按该下限计算，再乘主人的冷却缩减。（Enable this familiar's base-cooldown floor: a spell whose base cooldown is below the floor is treated as the floor first, and only then scaled by the owner's cooldown reduction.）
+			enabled = true
+			#冷却下限，单位为秒（默认 4.0 秒 = 80 tick）。（Cooldown floor in seconds; 4.0 seconds equals 80 ticks.）
+			#Range: 0.0 ~ 3600.0
+			min_cooldown_seconds = 4.0
+
+	[familiars.familiar_drygmy]
+
+		[familiars.familiar_drygmy.general]
+			#启用该使魔提供的游戏属性加成。（Enable this familiar's gameplay bonuses.）
+			bonuses_enabled = true
+			#首次召唤时显示该使魔模型；激活期间可通过潜行施法切换。（Show this familiar model when first summoned; sneak-cast toggles it while active.）
+			show_model = true
+			#1级使魔的基础持续时间，单位为秒。（Level 1 base duration in seconds.）
+			#Range: 1 ~ 86400
+			base_duration_seconds = 180
+			#1级之后每提升一级增加的持续时间，单位为秒。（Extra duration in seconds for every level after level 1.）
+			#Range: 0 ~ 86400
+			duration_per_level_seconds = 60
+
+		[familiars.familiar_drygmy.bonuses]
+			#独立启用主要属性加成。（Enable the primary bonus independently.）
+			extra_loot_copies_enabled = true
+			#每级额外复制的完整战利品份数；最终小数部分按概率结算。（Extra full loot copies per level; fractional final values are rolled probabilistically.）
+			#Range: 0.0 ~ 1000000.0
+			extra_loot_copies_per_level = 1.0
+			#主要属性加成的最终上限。（Maximum final value for the primary bonus.）
+			#Range: 0.0 ~ 1000000.0
+			extra_loot_copies_cap = 10.0
+
+		[familiars.familiar_drygmy.automatic_spellcasting]
+			#允许该使魔自动寻找目标并施法；关闭时仍保留原型实体行动和主人跟随。（Allow this familiar to acquire targets and cast automatically; when disabled, the prototype entity AI and owner-follow behavior remain active.）
+			enabled = true
+			#空闲自主行动时与主人的最大距离，超出后会跟随。（Maximum owner distance during idle autonomous movement before following.）
+			#Range: 0.0 ~ 128.0
+			follow_radius = 5.0
+			#战斗时与主人的最大距离，超出后会跟随。（Maximum owner distance while fighting before following.）
+			#Range: 0.0 ~ 128.0
+			combat_follow_radius = 24.0
+			#空闲时触发传送回主人身边的距离。（Owner distance while idle at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			teleport_radius = 12.0
+			#战斗时触发传送回主人身边的距离。（Owner distance while fighting at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			combat_teleport_radius = 48.0
+			#1级使魔继承主人的法术强度比例（0.5代表50%）。（Owner spell-power ratio inherited at familiar level 1; 0.5 means 50%.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance = 0.5
+			#使魔每提升一级额外继承的主人法术强度比例。（Additional owner spell-power ratio inherited per familiar level.）
+			#Range: 0.0 ~ 10.0
+			spell_power_per_level = 0.1
+			#继承主人法术强度比例的上限。（Maximum owner spell-power inheritance multiplier.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance_cap = 1.0
+			#使魔按顺序尝试的ISSB法术ID列表；无效ID会被忽略，全部无效时使用曳光弹。（Ordered ISSB spell-id list; invalid ids are ignored, and guiding_bolt is used if none are valid.）
+			spell_ids = ["irons_spellbooks:divine_smite"]
+
+		[familiars.familiar_drygmy.cooldown_floor]
+			#启用该使魔的施法冷却下限：法术自身基础冷却低于下限时按该下限计算，再乘主人的冷却缩减。（Enable this familiar's base-cooldown floor: a spell whose base cooldown is below the floor is treated as the floor first, and only then scaled by the owner's cooldown reduction.）
+			enabled = true
+			#冷却下限，单位为秒（默认 4.0 秒 = 80 tick）。（Cooldown floor in seconds; 4.0 seconds equals 80 ticks.）
+			#Range: 0.0 ~ 3600.0
+			min_cooldown_seconds = 4.0
+
+	[familiars.familiar_wixie]
+
+		[familiars.familiar_wixie.general]
+			#启用该使魔提供的游戏属性加成。（Enable this familiar's gameplay bonuses.）
+			bonuses_enabled = true
+			#首次召唤时显示该使魔模型；激活期间可通过潜行施法切换。（Show this familiar model when first summoned; sneak-cast toggles it while active.）
+			show_model = true
+			#1级使魔的基础持续时间，单位为秒。（Level 1 base duration in seconds.）
+			#Range: 1 ~ 86400
+			base_duration_seconds = 180
+			#1级之后每提升一级增加的持续时间，单位为秒。（Extra duration in seconds for every level after level 1.）
+			#Range: 0 ~ 86400
+			duration_per_level_seconds = 60
+
+		[familiars.familiar_wixie.bonuses]
+			#独立启用主要属性加成。（Enable the primary bonus independently.）
+			cooldown_reduction_enabled = true
+			#每级提供的冷却缩减（0.025代表2.5%）。（Cooldown reduction per spell level; 0.05 means 5%.）
+			#Range: 0.0 ~ 1000000.0
+			cooldown_reduction_per_level = 0.025
+			#主要属性加成的最终上限。（Maximum final value for the primary bonus.）
+			#Range: 0.0 ~ 1000000.0
+			cooldown_reduction_cap = 1.0
+
+		[familiars.familiar_wixie.automatic_spellcasting]
+			#允许该使魔自动寻找目标并施法；关闭时仍保留原型实体行动和主人跟随。（Allow this familiar to acquire targets and cast automatically; when disabled, the prototype entity AI and owner-follow behavior remain active.）
+			enabled = true
+			#空闲自主行动时与主人的最大距离，超出后会跟随。（Maximum owner distance during idle autonomous movement before following.）
+			#Range: 0.0 ~ 128.0
+			follow_radius = 5.0
+			#战斗时与主人的最大距离，超出后会跟随。（Maximum owner distance while fighting before following.）
+			#Range: 0.0 ~ 128.0
+			combat_follow_radius = 24.0
+			#空闲时触发传送回主人身边的距离。（Owner distance while idle at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			teleport_radius = 12.0
+			#战斗时触发传送回主人身边的距离。（Owner distance while fighting at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			combat_teleport_radius = 48.0
+			#1级使魔继承主人的法术强度比例（0.5代表50%）。（Owner spell-power ratio inherited at familiar level 1; 0.5 means 50%.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance = 0.5
+			#使魔每提升一级额外继承的主人法术强度比例。（Additional owner spell-power ratio inherited per familiar level.）
+			#Range: 0.0 ~ 10.0
+			spell_power_per_level = 0.1
+			#继承主人法术强度比例的上限。（Maximum owner spell-power inheritance multiplier.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance_cap = 1.0
+			#使魔按顺序尝试的ISSB法术ID列表；无效ID会被忽略，全部无效时使用曳光弹。（Ordered ISSB spell-id list; invalid ids are ignored, and guiding_bolt is used if none are valid.）
+			spell_ids = ["irons_spellbooks:magic_arrow"]
+
+		[familiars.familiar_wixie.cooldown_floor]
+			#启用该使魔的施法冷却下限：法术自身基础冷却低于下限时按该下限计算，再乘主人的冷却缩减。（Enable this familiar's base-cooldown floor: a spell whose base cooldown is below the floor is treated as the floor first, and only then scaled by the owner's cooldown reduction.）
+			enabled = true
+			#冷却下限，单位为秒（默认 4.0 秒 = 80 tick）。（Cooldown floor in seconds; 4.0 seconds equals 80 ticks.）
+			#Range: 0.0 ~ 3600.0
+			min_cooldown_seconds = 4.0
+
+	[familiars.familiar_whirlisprig]
+
+		[familiars.familiar_whirlisprig.general]
+			#启用该使魔提供的游戏属性加成。（Enable this familiar's gameplay bonuses.）
+			bonuses_enabled = true
+			#首次召唤时显示该使魔模型；激活期间可通过潜行施法切换。（Show this familiar model when first summoned; sneak-cast toggles it while active.）
+			show_model = true
+			#1级使魔的基础持续时间，单位为秒。（Level 1 base duration in seconds.）
+			#Range: 1 ~ 86400
+			base_duration_seconds = 180
+			#1级之后每提升一级增加的持续时间，单位为秒。（Extra duration in seconds for every level after level 1.）
+			#Range: 0 ~ 86400
+			duration_per_level_seconds = 60
+
+		[familiars.familiar_whirlisprig.bonuses]
+			#独立启用主要属性加成。（Enable the primary bonus independently.）
+			mana_regeneration_enabled = true
+			#每级提供的法力回复加成（0.075代表7.5%）。（Mana-regeneration bonus per spell level; 0.10 means 10%.）
+			#Range: 0.0 ~ 1000000.0
+			mana_regeneration_per_level = 0.075
+			#主要属性加成的最终上限。（Maximum final value for the primary bonus.）
+			#Range: 0.0 ~ 1000000.0
+			mana_regeneration_cap = 2.0
+
+		[familiars.familiar_whirlisprig.automatic_spellcasting]
+			#允许该使魔自动寻找目标并施法；关闭时仍保留原型实体行动和主人跟随。（Allow this familiar to acquire targets and cast automatically; when disabled, the prototype entity AI and owner-follow behavior remain active.）
+			enabled = true
+			#空闲自主行动时与主人的最大距离，超出后会跟随。（Maximum owner distance during idle autonomous movement before following.）
+			#Range: 0.0 ~ 128.0
+			follow_radius = 5.0
+			#战斗时与主人的最大距离，超出后会跟随。（Maximum owner distance while fighting before following.）
+			#Range: 0.0 ~ 128.0
+			combat_follow_radius = 24.0
+			#空闲时触发传送回主人身边的距离。（Owner distance while idle at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			teleport_radius = 12.0
+			#战斗时触发传送回主人身边的距离。（Owner distance while fighting at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			combat_teleport_radius = 48.0
+			#1级使魔继承主人的法术强度比例（0.5代表50%）。（Owner spell-power ratio inherited at familiar level 1; 0.5 means 50%.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance = 0.5
+			#使魔每提升一级额外继承的主人法术强度比例。（Additional owner spell-power ratio inherited per familiar level.）
+			#Range: 0.0 ~ 10.0
+			spell_power_per_level = 0.1
+			#继承主人法术强度比例的上限。（Maximum owner spell-power inheritance multiplier.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance_cap = 1.0
+			#使魔按顺序尝试的ISSB法术ID列表；无效ID会被忽略，全部无效时使用曳光弹。（Ordered ISSB spell-id list; invalid ids are ignored, and guiding_bolt is used if none are valid.）
+			spell_ids = ["irons_spellbooks:acid_orb"]
+
+		[familiars.familiar_whirlisprig.cooldown_floor]
+			#启用该使魔的施法冷却下限：法术自身基础冷却低于下限时按该下限计算，再乘主人的冷却缩减。（Enable this familiar's base-cooldown floor: a spell whose base cooldown is below the floor is treated as the floor first, and only then scaled by the owner's cooldown reduction.）
+			enabled = true
+			#冷却下限，单位为秒（默认 4.0 秒 = 80 tick）。（Cooldown floor in seconds; 4.0 seconds equals 80 ticks.）
+			#Range: 0.0 ~ 3600.0
+			min_cooldown_seconds = 4.0
+
+	[familiars.familiar_amethyst_golem]
+
+		[familiars.familiar_amethyst_golem.general]
+			#启用该使魔提供的游戏属性加成。（Enable this familiar's gameplay bonuses.）
+			bonuses_enabled = true
+			#首次召唤时显示该使魔模型；激活期间可通过潜行施法切换。（Show this familiar model when first summoned; sneak-cast toggles it while active.）
+			show_model = true
+			#1级使魔的基础持续时间，单位为秒。（Level 1 base duration in seconds.）
+			#Range: 1 ~ 86400
+			base_duration_seconds = 180
+			#1级之后每提升一级增加的持续时间，单位为秒。（Extra duration in seconds for every level after level 1.）
+			#Range: 0 ~ 86400
+			duration_per_level_seconds = 60
+
+		[familiars.familiar_amethyst_golem.bonuses]
+			#独立启用主要属性加成。（Enable the primary bonus independently.）
+			max_mana_enabled = true
+			#每级增加的最大法力值。（Maximum mana added per spell level.）
+			#Range: 0.0 ~ 1000000.0
+			max_mana_per_level = 40.0
+			#主要属性加成的最终上限。（Maximum final value for the primary bonus.）
+			#Range: 0.0 ~ 1000000.0
+			max_mana_cap = 400.0
+			#独立启用次要属性加成。（Enable the secondary bonus independently.）
+			spell_resistance_enabled = true
+			#每级提供的法术抗性（0.075代表7.5%）。（Spell resistance per spell level; 0.15 means 15%.）
+			#Range: 0.0 ~ 1000000.0
+			spell_resistance_per_level = 0.075
+			#次要属性加成的最终上限。（Maximum final value for the secondary bonus.）
+			#Range: 0.0 ~ 1000000.0
+			spell_resistance_cap = 0.9
+
+		[familiars.familiar_amethyst_golem.automatic_spellcasting]
+			#允许该使魔自动寻找目标并施法；关闭时仍保留原型实体行动和主人跟随。（Allow this familiar to acquire targets and cast automatically; when disabled, the prototype entity AI and owner-follow behavior remain active.）
+			enabled = true
+			#空闲自主行动时与主人的最大距离，超出后会跟随。（Maximum owner distance during idle autonomous movement before following.）
+			#Range: 0.0 ~ 128.0
+			follow_radius = 5.0
+			#战斗时与主人的最大距离，超出后会跟随。（Maximum owner distance while fighting before following.）
+			#Range: 0.0 ~ 128.0
+			combat_follow_radius = 24.0
+			#空闲时触发传送回主人身边的距离。（Owner distance while idle at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			teleport_radius = 12.0
+			#战斗时触发传送回主人身边的距离。（Owner distance while fighting at which the familiar teleports back.）
+			#Range: 0.0 ~ 256.0
+			combat_teleport_radius = 48.0
+			#1级使魔继承主人的法术强度比例（0.5代表50%）。（Owner spell-power ratio inherited at familiar level 1; 0.5 means 50%.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance = 0.5
+			#使魔每提升一级额外继承的主人法术强度比例。（Additional owner spell-power ratio inherited per familiar level.）
+			#Range: 0.0 ~ 10.0
+			spell_power_per_level = 0.1
+			#继承主人法术强度比例的上限。（Maximum owner spell-power inheritance multiplier.）
+			#Range: 0.0 ~ 10.0
+			spell_power_inheritance_cap = 1.0
+			#使魔按顺序尝试的ISSB法术ID列表；无效ID会被忽略，全部无效时使用曳光弹。（Ordered ISSB spell-id list; invalid ids are ignored, and guiding_bolt is used if none are valid.）
+			spell_ids = ["irons_spellbooks:fortify"]
+
+		[familiars.familiar_amethyst_golem.cooldown_floor]
+			#启用该使魔的施法冷却下限：法术自身基础冷却低于下限时按该下限计算，再乘主人的冷却缩减。（Enable this familiar's base-cooldown floor: a spell whose base cooldown is below the floor is treated as the floor first, and only then scaled by the owner's cooldown reduction.）
+			enabled = true
+			#冷却下限，单位为秒（默认 4.0 秒 = 80 tick）。（Cooldown floor in seconds; 4.0 seconds equals 80 ticks.）
+			#Range: 0.0 ~ 3600.0
+			min_cooldown_seconds = 4.0
+

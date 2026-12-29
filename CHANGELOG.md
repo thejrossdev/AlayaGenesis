@@ -13,6 +13,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Mods
 
+## [0.0.5] - 2026-12-29
+
+### Changes
+
+- Sync configs from dev modpack
+- Added new recipes
+
+### Bug fixes
+
+### Mods
+
+- Sync mods from dev modpack
+
 ## [0.0.4] - 2026-08-05
 
 ### Changes

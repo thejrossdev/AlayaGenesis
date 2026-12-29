@@ -1,0 +1,82 @@
+#Allow native comet explosions to affect blocks. False keeps entity damage and visuals.
+comet_terrain_damage = false
+
+[mana]
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	lich_missile = 40
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	petal_blade = 50
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	lich_comet = 200
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	spore_ball = 150
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	comet_burst = 200
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	spore_burst = 150
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	obsidian_burst = 200
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	fire_wave = 300
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	obsidian_spikes = 240
+	#Ars mana per actual projectile / effect activation.
+	#Range: 0 ~ 100000
+	earthdive = 100
+	#Ars mana per prepaid second of active laser; charge-up is free. At most three payments per beam.
+	#Range: 0 ~ 100000
+	gauntlet_laser = 120
+	#Additional payload mana per Amplify. Ordinary Ars method/augment costs remain separate.
+	#Range: 0 ~ 100000
+	per_amplify = 10
+
+[cooldowns]
+	#Shared per-caster/per-glyph cooldowns through Conflux active casting. Existing projectiles and repeated triggers continue.
+	enabled = true
+	#Apply cooldown checks and writes in creative mode. False bypasses both.
+	creativeCooldown = false
+
+	[cooldowns.seconds]
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		lich_missile = 2.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		petal_blade = 2.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		lich_comet = 15.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		spore_ball = 10.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		comet_burst = 15.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		spore_burst = 10.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		obsidian_burst = 10.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		fire_wave = 12.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		obsidian_spikes = 12.0
+		#Seconds from successful teleport; failure adds no cooldown.
+		#Range: 0.0 ~ 3600.0
+		earthdive = 5.0
+		#Seconds from acknowledged active release; duplicate occurrences are committed once.
+		#Range: 0.0 ~ 3600.0
+		gauntlet_laser = 10.0
+

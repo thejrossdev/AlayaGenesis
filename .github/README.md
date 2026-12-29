@@ -10,6 +10,10 @@ Please note that this modpack is still under development and subject to frequent
 be required during an update, you will be given clear, step-by-step instructions.
 ---
 
+<h2 align="center">Documentation</h2>
+Please read [docs](/docs/README.md) before asking.
+---
+
 <h2 align="center">External Credits</h2>
 
 - `Workflows` and `pakku overrides`
