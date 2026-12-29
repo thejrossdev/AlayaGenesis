@@ -1,0 +1,21 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1"
+	group: "5D04949622744DFD"
+	id: "26523D85E4B82029"
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		icon: "minecraft:iron_ingot"
+		id: "470360BD9B010E03"
+		tasks: [{
+			id: "152CC4D9668E23DF"
+			item: "minecraft:iron_ingot"
+			type: "item"
+		}]
+		x: -1.0d
+		y: -1.5d
+	}]
+	title: "1"
+}

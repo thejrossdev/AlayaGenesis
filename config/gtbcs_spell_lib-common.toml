@@ -1,10 +1,9 @@
-#Whether to log the dirt block on common setup
-logDirtBlock = true
-#A magic number
-#Range: > 0
-magicNumber = 42
-#What you want the introduction message to be for the magic number
-magicNumberIntroduction = "The magic number is... "
-#A list of items to log on common setup.
-items = ["minecraft:iron_ingot"]
+
+[summons]
+	#Limit the number of active 'Group' summon spells to one at a time || Default: true
+	limitGroupSummons = true
+	#Limit the number of active 'Elite' summon spells to one at a time || Default: true
+	limitEliteSummons = true
+	#Limit the number of active 'Behemoth' summon spells to one at a time || Default: true
+	limitBehemothSummons = true
 

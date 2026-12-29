@@ -1,0 +1,31 @@
+
+["Candy Portal"]
+	frameBlock = "minecraft:honeycomb_block"
+	igniterItem = "minecraft:cookie"
+	destination = "alexcaves_dimensions_portals:candy_cavity"
+
+["Primordial Portal"]
+	frameBlock = "alexscaves:licoroot"
+	igniterItem = "alexscaves:caramel_apple"
+	destination = "alexcaves_dimensions_portals:primordial_caves"
+
+["Forlorn Portal"]
+	frameBlock = "alexscaves:primal_magma"
+	igniterItem = "alexscaves:serene_salad"
+	destination = "alexcaves_dimensions_portals:forlorn_hollows"
+
+["Toxic Portal"]
+	frameBlock = "alexscaves:stripped_thornwood_wood"
+	igniterItem = "alexscaves:vesper_wing"
+	destination = "alexcaves_dimensions_portals:toxic_caves"
+
+["Magnetic Portal"]
+	frameBlock = "alexscaves:block_of_uranium"
+	igniterItem = "alexscaves:fissile_core"
+	destination = "alexcaves_dimensions_portals:magnetic_caves"
+
+["Abyssal Portal"]
+	frameBlock = "alexscaves:block_of_azure_neodymium"
+	igniterItem = "minecraft:heart_of_the_sea"
+	destination = "alexcaves_dimensions_portals:abyssal_chasm"
+

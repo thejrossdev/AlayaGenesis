@@ -1,0 +1,20 @@
+{
+  "_comment_enabled": "Toggle mod functionality entirely",
+  "enabled": true,
+  "_comment_includeVanilla": "Whether base game recipes should be processed",
+  "includeVanilla": true,
+  "_comment_anvilTier": "Tier level required for forging (stone, iron, steel, tier_a, tier_b)",
+  "anvilTier": "iron",
+  "_comment_converterBlacklist": "Registry IDs of recipes or items to totally skip",
+  "converterBlacklist": [],
+  "_comment_minBlueprintCount": "Categories with item counts below this threshold become Exotics",
+  "minBlueprintCount": 3,
+  "_comment_hammeringDivideBy": "Dividing factor applied to base damage/armor for crafting cycles",
+  "hammeringDivideBy": 2.0,
+  "_comment_minHammering": "Weapons with hits under this value after dividing will have its hits turned into the fallback hits",
+  "minHammering": 3,
+  "_comment_aMinHammering": "Armors with hits under this value after dividing will have its hits turned into the fallback hits",
+  "aMinHammering": 3,
+  "_comment_hammering": "fallback hits on a weapon recipe if the original hits is under the config, for armor aMinHammering, for weapons hammering",
+  "hammering": 3
+}

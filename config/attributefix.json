@@ -88,6 +88,17 @@
         "value": 100
       }
     },
+    "combat_evolution:execution_regen_amount": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+        "value": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      }
+    },
     "epicfight:offhand_armor_negation": {
       "enabled": false,
       "min": {
@@ -165,11 +176,44 @@
         "value": 10
       }
     },
+    "ars_conflux:confluence_spell_power": {
+      "enabled": false,
+      "min": {
+        "default": -1024,
+        "value": -1024
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
+    "gtbcs_spell_lib:healing_received": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "minecraft:generic.luck": {
       "enabled": true,
       "min": {
         "default": -1024,
         "value": -1024
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
+    "irons_lib:healing_received": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
       },
       "max": {
         "default": 1024,
@@ -253,6 +297,17 @@
         "value": 10
       }
     },
+    "ars_conflux:cooldown_reduction": {
+      "enabled": false,
+      "min": {
+        "default": -10,
+        "value": -10
+      },
+      "max": {
+        "default": 1,
+        "value": 1
+      }
+    },
     "irons_spellbooks:casting_movespeed": {
       "enabled": false,
       "min": {
@@ -273,6 +328,17 @@
       "max": {
         "default": 100,
         "value": 100
+      }
+    },
+    "irons_lib:experience_gained": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "infinitygolem:action_state": {
@@ -319,6 +385,17 @@
         "value": 1
       }
     },
+    "saintsdragons:fire_resistance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 100,
+        "value": 100
+      }
+    },
     "attributeslib:crit_chance": {
       "enabled": false,
       "min": {
@@ -352,6 +429,17 @@
         "value": 1000000
       }
     },
+    "combat_evolution:execution_regen_percent": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+        "value": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      }
+    },
     "obscure_api:accuracy": {
       "enabled": false,
       "min": {
@@ -372,6 +460,17 @@
       "max": {
         "default": 10000,
         "value": 10000
+      }
+    },
+    "ars_conflux:cast_time_reduction": {
+      "enabled": false,
+      "min": {
+        "default": -10,
+        "value": -10
+      },
+      "max": {
+        "default": 1,
+        "value": 1
       }
     },
     "irons_spellbooks:holy_spell_power": {
@@ -416,6 +515,28 @@
       "max": {
         "default": 10,
         "value": 10
+      }
+    },
+    "irons_lib:projectile_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
+    "mobspawncontroller:generic.scale": {
+      "enabled": false,
+      "min": {
+        "default": 0.0625,
+        "value": 0.0625
+      },
+      "max": {
+        "default": 16,
+        "value": 16
       }
     },
     "manaunification:mana_regen": {
@@ -495,6 +616,17 @@
         "value": 34
       }
     },
+    "lycanitesmobs:ranged_speed": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "minecraft:generic.flying_speed": {
       "enabled": true,
       "min": {
@@ -548,6 +680,17 @@
       "max": {
         "default": 10,
         "value": 10
+      }
+    },
+    "irons_lib:dodge_chance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "caelus:fall_flying": {
@@ -660,6 +803,17 @@
         "value": 1024
       }
     },
+    "ars_nouveau_spellbooks:ars_nouveau_magic_resist": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "minecraft:horse.jump_strength": {
       "enabled": true,
       "min": {
@@ -680,6 +834,17 @@
       "max": {
         "default": 10000,
         "value": 10000
+      }
+    },
+    "lycanitesmobs:defense": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "irons_spellbooks:max_mana": {
@@ -847,6 +1012,17 @@
         "value": 100
       }
     },
+    "notsoshrimple:generic.smithing_stone_extra_durability": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+        "value": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      }
+    },
     "lodestone:magic_proficiency": {
       "enabled": false,
       "min": {
@@ -856,6 +1032,17 @@
       "max": {
         "default": 2048,
         "value": 2048
+      }
+    },
+    "ars_nouveau_spellbooks:ars_nouveau_spell_power": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
       }
     },
     "attributeslib:cold_damage": {
@@ -878,6 +1065,17 @@
       "max": {
         "default": 1000,
         "value": 1000
+      }
+    },
+    "irons_lib:arrow_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "irons_spellbooks:fire_spell_power": {
@@ -924,6 +1122,17 @@
         "value": 100
       }
     },
+    "irons_lib:mining_speed": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "obscure_api:magic_damage": {
       "enabled": false,
       "min": {
@@ -946,6 +1155,17 @@
         "value": 100
       }
     },
+    "saintsdragons:blast_resistance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 100,
+        "value": 100
+      }
+    },
     "irons_spellbooks:cooldown_reduction": {
       "enabled": false,
       "min": {
@@ -955,6 +1175,17 @@
       "max": {
         "default": 100,
         "value": 100
+      }
+    },
+    "gtbcs_spell_lib:damage_taken": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
       }
     },
     "irons_spellbooks:spell_power": {
@@ -988,6 +1219,17 @@
       "max": {
         "default": 1,
         "value": 1
+      }
+    },
+    "combat_evolution:execution_damage_multiply": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+        "value": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
       }
     },
     "not_enough_glyphs:not_enough_glyphs.perk.mana_discount": {
@@ -1120,6 +1362,17 @@
       "max": {
         "default": 100,
         "value": 100
+      }
+    },
+    "gtbcs_spell_lib:elemental_permeability": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
       }
     },
     "traveloptics:aqua_spell_power": {
@@ -1276,6 +1529,17 @@
         "value": 1
       }
     },
+    "gtbcs_spell_lib:summon_health": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "legendarysurvivaloverhaul:heat_resistance": {
       "enabled": false,
       "min": {
@@ -1340,6 +1604,17 @@
       "max": {
         "default": 100,
         "value": 100
+      }
+    },
+    "irons_lib:armor_pierce": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "legendarysurvivaloverhaul:left_arm_resistance": {
@@ -1439,6 +1714,28 @@
       "max": {
         "default": 10,
         "value": 10
+      }
+    },
+    "saintsdragons:double_jump": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
+      }
+    },
+    "irons_lib:crit_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "parcool:max_stamina": {

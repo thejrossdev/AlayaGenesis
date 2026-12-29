@@ -1,0 +1,554 @@
+{
+  "dreamwoods:moor": {
+    "r": 54,
+    "g": 112,
+    "b": 0,
+    "cave": false
+  },
+  "dreamwoods:lush_meadow": {
+    "r": 78,
+    "g": 79,
+    "b": 230,
+    "cave": false
+  },
+  "dreamwoods:redwood_forest": {
+    "r": 105,
+    "g": 78,
+    "b": 240,
+    "cave": false
+  },
+  "dreamwoods:poplar_slopes": {
+    "r": 194,
+    "g": 200,
+    "b": 6,
+    "cave": false
+  },
+  "dreamwoods:spruce_lowlands": {
+    "r": 68,
+    "g": 105,
+    "b": 86,
+    "cave": false
+  },
+  "dreamwoods:seasonal_grove": {
+    "r": 245,
+    "g": 70,
+    "b": 191,
+    "cave": false
+  },
+  "mofus_better_end_:green_field_island": {
+    "r": 4,
+    "g": 146,
+    "b": 143,
+    "cave": false
+  },
+  "dreamwoods:white_shore": {
+    "r": 182,
+    "g": 210,
+    "b": 255,
+    "cave": false
+  },
+  "dreamwoods:wooded_slopes": {
+    "r": 163,
+    "g": 36,
+    "b": 235,
+    "cave": false
+  },
+  "dreamwoods:poplar_grove": {
+    "r": 221,
+    "g": 170,
+    "b": 239,
+    "cave": false
+  },
+  "netherexp:sorrowsquash_pastures": {
+    "r": 8,
+    "g": 25,
+    "b": 3,
+    "cave": false
+  },
+  "netherexp:black_ice_glaciers": {
+    "r": 17,
+    "g": 234,
+    "b": 68,
+    "cave": false
+  },
+  "dreamwoods:thermal_springs": {
+    "r": 45,
+    "g": 66,
+    "b": 191,
+    "cave": false
+  },
+  "dreamwoods:fir_forest": {
+    "r": 209,
+    "g": 190,
+    "b": 36,
+    "cave": false
+  },
+  "dreamwoods:snowy_pinelands": {
+    "r": 105,
+    "g": 89,
+    "b": 134,
+    "cave": false
+  },
+  "dreamwoods:autumnal_hills": {
+    "r": 103,
+    "g": 62,
+    "b": 0,
+    "cave": false
+  },
+  "epicfight_leonidas:rockwind_ruins": {
+    "r": 82,
+    "g": 61,
+    "b": 69,
+    "cave": false
+  },
+  "mofus_better_end_:blood_stars_hills_biome": {
+    "r": 164,
+    "g": 237,
+    "b": 132,
+    "cave": false
+  },
+  "alexscaves:magnetic_caves": {
+    "r": 47,
+    "g": 145,
+    "b": 140,
+    "cave": false
+  },
+  "dreamwoods:fall_snowy_grove": {
+    "r": 227,
+    "g": 112,
+    "b": 245,
+    "cave": false
+  },
+  "dreamwoods:tundra": {
+    "r": 62,
+    "g": 171,
+    "b": 40,
+    "cave": false
+  },
+  "mofus_better_end_:moss_midlands": {
+    "r": 253,
+    "g": 171,
+    "b": 215,
+    "cave": false
+  },
+  "dreamwoods:spruce_slopes": {
+    "r": 98,
+    "g": 42,
+    "b": 214,
+    "cave": false
+  },
+  "quark:glimmering_weald": {
+    "r": 241,
+    "g": 141,
+    "b": 229,
+    "cave": false
+  },
+  "dreamwoods:elder_woods": {
+    "r": 157,
+    "g": 3,
+    "b": 137,
+    "cave": false
+  },
+  "ars_elemental:flashing_forest": {
+    "r": 251,
+    "g": 194,
+    "b": 132,
+    "cave": false
+  },
+  "epicfight_arachne:arachne_nest": {
+    "r": 49,
+    "g": 5,
+    "b": 180,
+    "cave": false
+  },
+  "alexscaves:primordial_caves": {
+    "r": 145,
+    "g": 162,
+    "b": 12,
+    "cave": false
+  },
+  "dreamwoods:blooming_grove": {
+    "r": 29,
+    "g": 52,
+    "b": 190,
+    "cave": false
+  },
+  "dreamwoods:flowering_fields": {
+    "r": 123,
+    "g": 52,
+    "b": 179,
+    "cave": false
+  },
+  "dreamwoods:boskage": {
+    "r": 163,
+    "g": 104,
+    "b": 242,
+    "cave": false
+  },
+  "dreamwoods:volcano_fields": {
+    "r": 122,
+    "g": 213,
+    "b": 223,
+    "cave": false
+  },
+  "dreamwoods:fairy_garden": {
+    "r": 85,
+    "g": 172,
+    "b": 150,
+    "cave": false
+  },
+  "dreamwoods:savanna_grove": {
+    "r": 55,
+    "g": 41,
+    "b": 53,
+    "cave": false
+  },
+  "dreamwoods:tropical_river": {
+    "r": 66,
+    "g": 101,
+    "b": 158,
+    "cave": false
+  },
+  "dreamwoods:weeping_grove": {
+    "r": 119,
+    "g": 149,
+    "b": 133,
+    "cave": false
+  },
+  "threateningly_mobs:star_desert": {
+    "r": 32,
+    "g": 23,
+    "b": 95,
+    "cave": false
+  },
+  "dreamwoods:snowy_forest": {
+    "r": 111,
+    "g": 2,
+    "b": 79,
+    "cave": false
+  },
+  "dreamwoods:calcite_plateau": {
+    "r": 33,
+    "g": 71,
+    "b": 25,
+    "cave": false
+  },
+  "netherexp:exhaust_mire": {
+    "r": 20,
+    "g": 33,
+    "b": 108,
+    "cave": false
+  },
+  "dreamwoods:flooded_rainforest": {
+    "r": 54,
+    "g": 56,
+    "b": 106,
+    "cave": false
+  },
+  "arachnophobia:spider_cave": {
+    "r": 191,
+    "g": 252,
+    "b": 251,
+    "cave": false
+  },
+  "dreamwoods:morass": {
+    "r": 201,
+    "g": 197,
+    "b": 143,
+    "cave": false
+  },
+  "dreamwoods:bayou": {
+    "r": 121,
+    "g": 3,
+    "b": 217,
+    "cave": false
+  },
+  "mimic:the_lethean_sea": {
+    "r": 165,
+    "g": 91,
+    "b": 250,
+    "cave": false
+  },
+  "ars_elemental:blazing_forest": {
+    "r": 210,
+    "g": 255,
+    "b": 1,
+    "cave": false
+  },
+  "ars_elemental:cascading_forest": {
+    "r": 217,
+    "g": 41,
+    "b": 1,
+    "cave": false
+  },
+  "dreamwoods:wet_larch_forest": {
+    "r": 102,
+    "g": 89,
+    "b": 190,
+    "cave": false
+  },
+  "dreamwoods:spinney": {
+    "r": 159,
+    "g": 89,
+    "b": 189,
+    "cave": false
+  },
+  "dreamwoods:ice_grove": {
+    "r": 40,
+    "g": 242,
+    "b": 232,
+    "cave": false
+  },
+  "dreamwoods:gravel_beach": {
+    "r": 72,
+    "g": 112,
+    "b": 110,
+    "cave": false
+  },
+  "the_amazing_world_of_mobs:voidbiome": {
+    "r": 127,
+    "g": 185,
+    "b": 203,
+    "cave": false
+  },
+  "dreamwoods:lush_coniferous_forest": {
+    "r": 163,
+    "g": 177,
+    "b": 127,
+    "cave": false
+  },
+  "dreamwoods:frozen_shore": {
+    "r": 147,
+    "g": 247,
+    "b": 236,
+    "cave": false
+  },
+  "alexscaves:abyssal_chasm": {
+    "r": 181,
+    "g": 7,
+    "b": 13,
+    "cave": false
+  },
+  "dreamwoods:jungle_shore": {
+    "r": 154,
+    "g": 40,
+    "b": 117,
+    "cave": false
+  },
+  "dreamwoods:ruby_maple_forest": {
+    "r": 237,
+    "g": 219,
+    "b": 53,
+    "cave": false
+  },
+  "mofus_better_end_:root_archipelago": {
+    "r": 46,
+    "g": 86,
+    "b": 20,
+    "cave": false
+  },
+  "alexscaves:toxic_caves": {
+    "r": 217,
+    "g": 214,
+    "b": 35,
+    "cave": false
+  },
+  "dreamwoods:seasonal_taiga": {
+    "r": 77,
+    "g": 26,
+    "b": 49,
+    "cave": false
+  },
+  "mofus_better_end_:blood_stars_midlands": {
+    "r": 41,
+    "g": 192,
+    "b": 205,
+    "cave": false
+  },
+  "dreamwoods:old_growth_swampland": {
+    "r": 169,
+    "g": 78,
+    "b": 248,
+    "cave": false
+  },
+  "dreamwoods:twilight_wetlands": {
+    "r": 162,
+    "g": 21,
+    "b": 249,
+    "cave": false
+  },
+  "dreamwoods:azure_cove": {
+    "r": 140,
+    "g": 24,
+    "b": 139,
+    "cave": false
+  },
+  "dreamwoods:lush_grassland": {
+    "r": 199,
+    "g": 131,
+    "b": 145,
+    "cave": false
+  },
+  "dreamwoods:arid_plains": {
+    "r": 85,
+    "g": 7,
+    "b": 198,
+    "cave": false
+  },
+  "mofus_better_end_:mycelium_asteroid_path": {
+    "r": 217,
+    "g": 240,
+    "b": 176,
+    "cave": false
+  },
+  "dreamwoods:grassy_badlands": {
+    "r": 110,
+    "g": 144,
+    "b": 4,
+    "cave": false
+  },
+  "wraithon:the_wraithium_battlegrounds": {
+    "r": 56,
+    "g": 118,
+    "b": 229,
+    "cave": false
+  },
+  "dreamwoods:ice_abyss": {
+    "r": 87,
+    "g": 155,
+    "b": 39,
+    "cave": false
+  },
+  "dreamwoods:grassy_shore": {
+    "r": 16,
+    "g": 123,
+    "b": 3,
+    "cave": false
+  },
+  "dreamwoods:alpine_fields": {
+    "r": 218,
+    "g": 172,
+    "b": 254,
+    "cave": false
+  },
+  "streamsreflowing:stream": {
+    "r": 144,
+    "g": 217,
+    "b": 88,
+    "cave": false
+  },
+  "dreamwoods:grim_woods": {
+    "r": 97,
+    "g": 170,
+    "b": 171,
+    "cave": false
+  },
+  "dreamwoods:northern_swamp": {
+    "r": 63,
+    "g": 65,
+    "b": 75,
+    "cave": false
+  },
+  "dreamwoods:temperate_hemlock_rainforest": {
+    "r": 200,
+    "g": 13,
+    "b": 20,
+    "cave": false
+  },
+  "alexscaves:candy_cavity": {
+    "r": 172,
+    "g": 91,
+    "b": 133,
+    "cave": false
+  },
+  "alexscaves:forlorn_hollows": {
+    "r": 231,
+    "g": 130,
+    "b": 129,
+    "cave": false
+  },
+  "dreamwoods:golden_aspen_spinney": {
+    "r": 114,
+    "g": 158,
+    "b": 82,
+    "cave": false
+  },
+  "dreamwoods:roofed_tropical_forest": {
+    "r": 122,
+    "g": 7,
+    "b": 244,
+    "cave": false
+  },
+  "terrablender:deferred_placeholder": {
+    "r": 250,
+    "g": 240,
+    "b": 234,
+    "cave": false
+  },
+  "dreamwoods:autumnal_wood": {
+    "r": 223,
+    "g": 121,
+    "b": 41,
+    "cave": false
+  },
+  "dreamwoods:fall_fruitfull_grove": {
+    "r": 163,
+    "g": 164,
+    "b": 217,
+    "cave": false
+  },
+  "ars_nouveau:archwood_forest": {
+    "r": 8,
+    "g": 14,
+    "b": 159,
+    "cave": false
+  },
+  "dreamwoods:poplar_fields": {
+    "r": 181,
+    "g": 153,
+    "b": 159,
+    "cave": false
+  },
+  "threateningly_mobs:distortion_land": {
+    "r": 162,
+    "g": 193,
+    "b": 84,
+    "cave": false
+  },
+  "dreamwoods:jungle_bushland": {
+    "r": 179,
+    "g": 195,
+    "b": 65,
+    "cave": false
+  },
+  "ars_elemental:flourishing_forest": {
+    "r": 250,
+    "g": 249,
+    "b": 227,
+    "cave": false
+  },
+  "threateningly_mobs:cursed_nest": {
+    "r": 93,
+    "g": 150,
+    "b": 161,
+    "cave": false
+  },
+  "dreamwoods:prairie": {
+    "r": 212,
+    "g": 30,
+    "b": 174,
+    "cave": false
+  },
+  "dreamwoods:thaumic_grove": {
+    "r": 79,
+    "g": 182,
+    "b": 61,
+    "cave": false
+  },
+  "mofus_better_end_:asteroid_path": {
+    "r": 164,
+    "g": 148,
+    "b": 133,
+    "cave": false
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "the_horseman:horseman": {
+    "NATURAL": true,
+    "CHUNK_GENERATION": true,
+    "SPAWNER": true,
+    "STRUCTURE": true,
+    "BREEDING": true,
+    "MOB_SUMMONED": true,
+    "JOCKEY": true,
+    "EVENT": true,
+    "CONVERSION": true,
+    "REINFORCEMENT": true,
+    "TRIGGERED": true,
+    "BUCKET": true,
+    "SPAWN_EGG": true,
+    "COMMAND": true,
+    "DISPENSER": true,
+    "PATROL": true,
+    "vanilla_spawn": {
+      "chance": 0.2,
+      "max_nearby": 2,
+      "nearby_radius": 32.0,
+      "spawn_types": [
+        "natural"
+      ]
+    }
+  },
+  "croaker:the_croaker": {
+    "NATURAL": true,
+    "CHUNK_GENERATION": true,
+    "SPAWNER": true,
+    "STRUCTURE": true,
+    "BREEDING": true,
+    "MOB_SUMMONED": true,
+    "JOCKEY": true,
+    "EVENT": true,
+    "CONVERSION": true,
+    "REINFORCEMENT": true,
+    "TRIGGERED": true,
+    "BUCKET": true,
+    "SPAWN_EGG": true,
+    "COMMAND": true,
+    "DISPENSER": true,
+    "PATROL": true,
+    "attributes": {
+      "minecraft:generic.max_health": 200.0
+    },
+    "vanilla_spawn": {
+      "chance": 0.05,
+      "spawn_multiplier": 16.0,
+      "max_nearby": 1,
+      "nearby_radius": 32.0,
+      "spawn_types": [
+        "natural"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "max_health": 270.0,
+  "armor": 8.0,
+  "flying_speed": 0.0,
+  "abilities": {
+    "paw_sweep": {
+      "damage": 18.0
+    },
+    "bite": {
+      "damage": 16.0
+    },
+    "head_attack": {
+      "damage": 20.0
+    }
+  },
+  "extra": {
+    "egg_hatch_time_ticks_normal": 18000.0,
+    "taming_chance": 33.333333333333336,
+    "wild_swim_speed_multiplier": 2.5
+  }
+}

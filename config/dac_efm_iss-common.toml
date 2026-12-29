@@ -1,0 +1,153 @@
+
+#General
+[general]
+	#Reemplaza dungeons_and_combat:bloodymancer_cultist por la versión parcheada al aparecer en el mundo.
+	replaceBloodymancerCultist = true
+	#Reemplaza dungeons_and_combat:bloody_cultist por la versión parcheada al aparecer en el mundo.
+	replaceBloodyCultist = true
+	#Reemplaza dungeons_and_combat:remanent por la versión parcheada al aparecer en el mundo.
+	replaceRemanent = true
+	#Reemplaza dungeons_and_combat:counselor_skull por la versión parcheada.
+	replaceCounselorSkull = true
+	#Reemplaza dungeons_and_combat:royal_skull por la versión parcheada.
+	replaceRoyalSkull = true
+	#Reemplaza dungeons_and_combat:hermit_witch por la versión parcheada.
+	replaceHermitWitch = true
+	#Reemplaza dungeons_and_combat:skull por la versión parcheada.
+	replaceSkull = true
+	#Reemplaza dungeons_and_combat:skull_deserter por la versión parcheada.
+	replaceSkullDeserter = true
+	#Reemplaza dungeons_and_combat:mummy por la versión parcheada.
+	replaceMummy = true
+	#Reemplaza dungeons_and_combat:horuso por la versión parcheada.
+	replaceHoruso = true
+	#Golpes necesarios para que el stun normal de Epic Fight los aturda (1 = cada golpe, como un zombie). No afecta a la ruptura de postura ni a los derribos.
+	#Range: 1 ~ 20
+	hitsPerStun = 5
+	#Ticks sin recibir golpes tras los que se reinicia la cuenta de golpes para aturdir.
+	#Range: 1 ~ 1200
+	staggerResetTicks = 60
+	#Ticks sin recibir golpes antes de que la postura empiece a recuperarse.
+	#Range: 0 ~ 1200
+	postureRegenDelay = 60
+	#Daño extra de postura por punto de impacto (Epic Fight) del golpe.
+	#Range: 0.0 ~ 100.0
+	postureImpactMultiplier = 2.0
+	#Multiplicador global de la postura máxima de todos los mobs (más alto = más golpes para romperla y ejecutarlos). Con 4, una espada de diamante necesita unos 5-7 golpes seguidos.
+	#Range: 0.1 ~ 50.0
+	postureScale = 4.0
+	#Ticks de inmunidad a stun (Combat Evolution) tras romper la postura, para que el golpe siguiente no cancele la ventana de ejecución.
+	#Range: 0 ~ 600
+	neutralizeImmunityTicks = 100
+
+#Bloodymancer Cultist (mago)
+[bloodymancer_cultist]
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 40.0
+	#Daño por hechizo (el original hace 5.0 con su proyectil).
+	#Range: 0.0 ~ 1024.0
+	spellDamage = 5.0
+	#Postura máxima: daño acumulado necesario para neutralizarlo (ejecutable con Combat Evolution).
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 12.0
+	#Escala visual del modelo (1.0 = jugador). La hitbox está hecha para 1.1.
+	#Range: 0.5 ~ 2.0
+	modelScale = 1.1
+	#Range: 0 ~ 6000
+	blindnessTicks = 140
+	#Range: 0 ~ 6000
+	bleedingTicks = 160
+	#Intervalo mínimo entre hechizos (ticks).
+	#Range: 5 ~ 1200
+	castMinInterval = 50
+	#Intervalo máximo entre hechizos (ticks).
+	#Range: 5 ~ 1200
+	castMaxInterval = 80
+
+#Bloody Cultist (espadachín)
+[bloody_cultist]
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 40.0
+	#Daño base de ataque (el original tiene 1.0). El arma que empuña (ceremonial_dagger) no suma su daño vanilla.
+	#Range: 0.0 ~ 1024.0
+	attackDamage = 1.0
+	#Postura máxima: daño acumulado necesario para neutralizarlo (ejecutable con Combat Evolution).
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 15.0
+
+#Remanent
+[remanent]
+	#El original tiene 24.
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 48.0
+	#Daño base (el original tiene 5.0). El arma no suma su daño vanilla.
+	#Range: 0.0 ~ 1024.0
+	attackDamage = 5.0
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 15.0
+	#Probabilidad de aparecer con bronze_war_hammer en vez de bronze_sword.
+	#Range: 0.0 ~ 1.0
+	warHammerChance = 0.25
+
+#Counselor Skull (daño = original: 3 + cursed_steel_dagger)
+[counselor_skull]
+	#El original tiene 14.
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 28.0
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 12.0
+
+#Royal Skull (daño = original: 1 + royal_steel_sword)
+[royal_skull]
+	#El original tiene 12 (+ armadura royal steel).
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 24.0
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 18.0
+
+#Hermit Witch (bola de fuego ácido de 4 de daño cada 50 ticks, como el original)
+[hermit_witch]
+	#El original tiene 18.
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 36.0
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 12.0
+	#Escala visual (algo más alta que el jugador).
+	#Range: 0.5 ~ 2.0
+	scale = 1.08
+
+#Skull (desarmado; daño = original: 3)
+[skull]
+	#El original tiene 22.
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 44.0
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 12.0
+
+#Skull Deserter (daño = original: 1 + deserter_steel_sword)
+[skull_deserter]
+	#El original tiene 12 (+ armadura deserter).
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 24.0
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 18.0
+
+#Mummy (daño = original: 1 + dawn_breaker_sword)
+[mummy]
+	#El original tiene 24.
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 48.0
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 18.0
+
+#Horuso (volador; plumas de 5 de daño como el original)
+[horuso]
+	#El original tiene 20.
+	#Range: 1.0 ~ 4096.0
+	maxHealth = 40.0
+	#Range: 1.0 ~ 4096.0
+	maxPosture = 12.0
+	#Altura (bloques) que mantiene sobre el suelo al volar.
+	#Range: 0.5 ~ 6.0
+	hoverHeight = 1.6
+

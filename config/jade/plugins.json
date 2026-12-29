@@ -53,6 +53,7 @@
   },
   "saintsdragons": {
     "egg_timer": true,
+    "draconic_crucible_timer": true,
     "dragon_info": true
   },
   "treechop": {
@@ -87,9 +88,8 @@
     "ench": true,
     "spawner": true
   },
-  "iceandfire": {
-    "multipart": true,
-    "dragon": true
+  "the_lost_ones": {
+    "akpatok_hunger": true
   },
   "balm": {
     "jade": true

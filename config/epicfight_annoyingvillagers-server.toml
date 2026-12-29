@@ -1,0 +1,18 @@
+#Weapon durability consumed when a dangerous player attack is parried; zero disables durability loss.
+#Range: 0 ~ 10000
+weaponBreakingMechanismValue = 100
+#[ONLY WORK WHEN EpicFight: KickSkill is installed] Min chance for mob can wake up automatically on guard break
+#Range: 0.0 ~ 1.0
+mobGuardBreakWakeUpMinChance = 0.05
+#[ONLY WORK WHEN EpicFight: KickSkill is installed] Max chance for mob can wake up automatically on guard break
+#Range: 0.0 ~ 1.0
+mobGuardBreakWakeUpMaxChance = 0.4
+#Redirect an item's Epic Fight weapon capability preset only for AV NPC combat.
+#Format: source_item_id;target_weapon_capability_preset_id
+#The held item is not replaced. Only the Epic Fight capability/moveset used by the NPC is redirected.
+#Example: wom:agony;epicfight:spear
+weaponCapabilityRedirects = ["wom:agony;epicfight:spear", "wom:ender_slayer_scythe;epicfight:spear", "wom:enderblaster;epicfight:fist"]
+#Mob's stamina will be decreased by this percentage when get hit by Kick
+#Range: 0.0 ~ 1.0
+kickStaminaDecreasePercentage = 0.3
+
