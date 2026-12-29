@@ -105,10 +105,11 @@ function registerAttributesItems(e) {
 	// Examples. UUID для нового всегда должен быть уникален. Можно сделать тут: https://www.uuidtools.com/minecraft
 	//attributeAdd(e, ns.mc('diamond_sword'), 'irons_spellbooks:max_mana', 'a29efda9-b51e-4fac-92a1-7eeadaf9fe26', OPERATIONS.ADDITION, 'MY_LEGENDARY_ADDON', 20)
 
+	attributeAdd(e, ns.icf('copper_sword'), 'minecraft:generic.attack_damage', '0ccd9533-baa6-46c9-b3a7-6ec9f3142069', OPERATIONS.ADDITION, '+1dmg', 1)
+
 	//attributeRemove(e, ns.mc('diamond_sword'), 'irons_spellbooks:max_mana', 'a29efda9-b51e-4fac-92a1-7eeadaf9fe26')
 
 	// Дебаг атрибутов. Отображается в консоли
 	//debugAttributes(e, ns.tt('voidstrike_reaper'))
-
 
 }
